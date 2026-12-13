@@ -64,13 +64,37 @@ export default function Home() {
                         elements={[
                             <MenuElement
                                 title="About Me"
-                                subtitle="저에 대해"
+                                subtitle=""
                                 to="/about"
                                 onClick={() => setSelectedIndex(0)}
                             />,
                             <MenuElement
+                                title="Astroweave"
+                                subtitle="알다가도 모르겠는 세상을 위한"
+                                to="/projects/astroweave"
+                                onClick={() => setSelectedIndex(2)}
+                            />,
+                            <MenuElement
+                                title="weave"
+                                subtitle="중력과 물리력의 알수없는 혼종"
+                                to="/projects/weave"
+                                onClick={() => setSelectedIndex(3)}
+                            />,
+                            <MenuElement
+                                title="krawen"
+                                subtitle="최고의 복사기"
+                                to="/projects/krawen"
+                                onClick={() => setSelectedIndex(4)}
+                            />,
+                            // <MenuElement
+                            //     title="tetris_generic"
+                            //     subtitle="과하게 추상화된"
+                            //     to="/projects/tetris-generic"
+                            //     onClick={() => setSelectedIndex(5)}
+                            // />,
+                            <MenuElement
                                 title="Rainy Day"
-                                subtitle="비가온다"
+                                subtitle=""
                                 to="/rainy"
                                 onClick={() => setSelectedIndex(1)}
                             />
@@ -103,27 +127,7 @@ export default function Home() {
                     <InformationBar
                         githubUrl="https://github.com/ityeri/propofol"
                         githubProjectName="propofol"
-                        infoButtonSubtitle="information about"
-                        infoButtonTitle="This home page"
-                        bodyTitle="보이지 않는걸 보이기 위한 노력"
-                    >
-                        <div className="flex flex-col gap-5 break-keep">
-                            <p>
-                                짠 코드, 만든 프로젝트는 이거저거 많아도
-                                대부분이 눈으로 볼수 없는 백엔드 코드, 라이브러리 코드, 물리 실험 코드 등등..
-                            </p>
-                            <p>
-                                이런걸 암만 잘 짜놔도 한줄한줄 정성들여 봐줄 사람은 없기에,
-                                이걸 눈으로 보여줄 사이트는 하나 있어야겠다 싶었습니다
-                            </p>
-                            <p>
-                                그래서 만든 간단한 인터랙티브 미디어 웹사이트 입니다
-                            </p>
-                            <p>
-                                Enjoy :)
-                            </p>
-                        </div>
-                    </InformationBar>
+                    />
                 </div>
             </>}
         </motion.div>

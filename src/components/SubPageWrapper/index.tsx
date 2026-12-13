@@ -23,8 +23,6 @@ export default function SubPageWrapper(
     {
         bgColor,
         githubUrl, githubProjectName,
-        infoButtonSubtitle, infoButtonTitle,
-        infoTitle, info,
         children,
         fadeInDelay = 1.5
     }: SubPageWrapperParms
@@ -45,10 +43,10 @@ export default function SubPageWrapper(
         }}
     >
         <motion.div
-            className="absolute inset-0 -z-10 bg-background-secondary"
+            className="absolute inset-0 -z-10 bg-transition-highlight"
             initial={{opacity: 100}}
             animate={{opacity: 0}}
-            transition={{delay: 0.2, duration: 1}}
+            transition={{delay: 1, duration: 1}}
         />
 
         <motion.div
@@ -63,14 +61,9 @@ export default function SubPageWrapper(
             <InformationBar
                 githubUrl={githubUrl}
                 githubProjectName={githubProjectName}
-                infoButtonSubtitle={infoButtonSubtitle}
-                infoButtonTitle={infoButtonTitle}
-                bodyTitle={infoTitle}
                 withBackButton
                 fadeInDelay={fadeInDelay}
-            >
-                {info}
-            </InformationBar>
+            />
         </div>
     </motion.div>
 }
