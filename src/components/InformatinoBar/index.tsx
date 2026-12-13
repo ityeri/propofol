@@ -45,11 +45,7 @@ export default function InformationBar(
             }}
         />
 
-        <motion.div
-            layout
-            transition={{ease: "easeInOut", duration: 0.7}}
-            className="relative flex flex-col p-5 gap-5"
-        >
+        <div className="relative flex flex-col p-5 gap-5">
             <motion.div
                 initial={{transform: "translateX(50%)"}}
                 animate={{transform: "translateX(0)"}}
@@ -130,6 +126,6 @@ export default function InformationBar(
                     {children}
                 </div>
             </div>
-        </motion.div>
+        </div>
     </div>
 }

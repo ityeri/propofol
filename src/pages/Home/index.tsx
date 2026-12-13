@@ -1,17 +1,13 @@
 import InformationBar from "@/components/InformatinoBar";
 import CircleSelectMenu from "@/components/CircleSelectMenu/CircleSelectMenu.tsx";
 import MenuElement from "@/components/MenuElement";
+import ScrambleText from "@/components/ScrambleText";
 import {motion, usePresence} from "framer-motion";
 import {useEffect, useState} from "react";
-import {useScramble} from "@/useScramble.ts";
 
 export default function Home() {
     const [selectedIndex, setSelectedIndex] = useState<number | null>(null)
     const [mounted, setMounted] = useState(false)
-
-    const titleText = useScramble("Propofol", 2, 1.5, "easeInOut")
-    const subtitle1 = useScramble("Form Follows Function", 2, 1.5, "easeInOut")
-    const subtitle2 = useScramble("site by ityeri", 2, 2, "easeInOut")
 
     useEffect(() => {
         setTimeout(() => setMounted(true), 1000)
@@ -95,10 +91,10 @@ export default function Home() {
                 </motion.div>
 
                 <div className="flex flex-1 flex-col justify-center items-center">
-                    <h1 className="text-6xl">{titleText}</h1>
+                    <ScrambleText as="h1" className="text-6xl" text="Propofol" duration={2} delay={0.4} ease="easeInOut"/>
                     <div className="h-3"/>
-                    <a className="text-2xl">{subtitle1}</a>
-                    <small className="text-lg">{subtitle2}</small>
+                    <ScrambleText as="a" className="text-2xl" text="Form Follows Function" duration={2} delay={0.4} ease="easeInOut"/>
+                    <ScrambleText as="small" className="text-lg" text="site by ityeri" duration={2} delay={1.1} ease="easeInOut"/>
                 </div>
 
                 <div className="w-1/5"/>
@@ -121,7 +117,7 @@ export default function Home() {
                                 이걸 눈으로 보여줄 사이트는 하나 있어야겠다 싶었습니다
                             </p>
                             <p>
-                                그래서 만든 간단한 인터랙티브 미디어 웹사이트 입니다!
+                                그래서 만든 간단한 인터랙티브 미디어 웹사이트 입니다
                             </p>
                             <p>
                                 Enjoy :)
